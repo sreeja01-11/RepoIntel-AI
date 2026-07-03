@@ -1,4 +1,3 @@
-````markdown
 # RepoIntel-AI
 
 RepoIntel-AI is an advanced AI-powered static analysis pipeline that transforms GitHub URLs into comprehensive architectural insights. By combining deep code parsing, graph theory, and Large Language Models (LLMs), it automates the process of understanding and onboarding to new Python codebases.
