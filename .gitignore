@@ -1,0 +1,12 @@
+venv/
+.env
+
+data/repositories/*
+!data/repositories/.gitkeep
+
+__pycache__/
+*.pyc
+.pytest_cache/
+
+.vscode/
+.idea/
