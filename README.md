@@ -111,4 +111,3 @@ streamlit run dashboard/app.py
 - **Multi-Language Support:** Adding parsers for JavaScript, Go, and TypeScript.
 - **Asynchronous Processing:** Implementing Celery & Redis for background analysis of large-scale monorepos.
 - **Historical Analysis:** Tracking how complexity scores change across different Git commits.
-````
